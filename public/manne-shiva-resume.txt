@@ -1,0 +1,31 @@
+MANNE SHIVA
+Full Stack Developer | AI Engineer | Software Developer | Entrepreneur
+
+PROFILE
+B.Tech Electronics and Communication Engineering student (2023–2027), passionate about software development, artificial intelligence, and building innovative digital products.
+
+EDUCATION
+B.Tech — Electronics and Communication Engineering
+Kasireddy NarayanReddy College of Engineering and Research
+2023–2027
+
+AREAS OF INTEREST
+Full Stack Web Development; Artificial Intelligence and Machine Learning; AI Agents and Automation; UI/UX Design; Software Product Development; Entrepreneurship and Technology Innovation.
+
+TECHNOLOGIES
+Frontend: HTML5, CSS3, JavaScript, React.js
+Programming: Python, C, JavaScript
+Tools: Git, GitHub, VS Code, Figma, Vercel
+AI: Artificial Intelligence, Machine Learning, Generative AI, LLMs, RAG, AI Agents, API Integration, Automation
+
+SELECTED PROJECTS
+Instant Photo Gallery Website — Event photography galleries for sharing wedding and event photos.
+Lensorax — Photographer discovery and booking marketplace concept.
+Omni Bot Labs — AI, chatbot, and automation platform concept.
+AI Coding Agent — Prompt-led AI coding assistant concept.
+Sri Sai Swimming Pool Management System — Customer, subscription, payment, and admin management application.
+SRK Constructions Website — Construction and earthworks business website concept.
+Ganapathi Lodge Booking System — Lodge booking and management application concept.
+
+CONTACT
+Add email, LinkedIn, GitHub, experience, and certifications before sharing this resume.
